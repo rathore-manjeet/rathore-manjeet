@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋, I'm Manjeet Singh Rathore
 
-<!--
-**rathore-manjeet/rathore-manjeet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 💼 Integration Lead with 11+ years of experience
+- ☁️ Working with AWS, Databricks, Kafka, Kubernetes
+- 🔄 Expertise in TIBCO BWCE, Enterprise Integration, API Development
+- 🐍 Currently learning Python, AI, and Data Engineering
+- 🎯 Aspiring Solution Architect
 
-Here are some ideas to get you started:
+## Tech Stack
+- Integration: TIBCO BWCE, EMS, REST, SOAP
+- Data: Databricks, Spark, Delta Lake, SQL
+- Cloud: AWS
+- Messaging: Kafka
+- DevOps: Docker, Kubernetes, Jenkins, Git
+- Programming: Python, Java, SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Enterprise Integration Migration
+- Databricks Data Engineering
+- Python Automation Utilities
+
+## Certifications
+- Databricks Certified Data Engineer
+- Confluent Kafka Fundamentals
+
+## Connect with Me
+- LinkedIn: (your profile link)
+- Email: (optional)
